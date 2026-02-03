@@ -1,0 +1,20 @@
+"id_cliente","nome","cpf_cnpj","email","telefone","endereco","cidade","estado","data_cadastro","status","ultima_atualizacao_dt","obs"
+"1","João da Silva","12345678909","joao.silva@gmail.com","71999990001","Rua A, 10","Salvador","BA","2023-01-15","ATIVO","1/12/2025 10:30:00",
+"2","Maria Souza","12345678909","maria.souza@gmail.com","71999990002","Av. Central, 200","Salvador","BA","2023-01-15","ATIVO","1/12/2025 10:31:00",
+"3","Maria de Souza","12345678909","maria.souza@","71999990002","Av Central, 200","Salvador","BA",,"ATIVO","1/12/2025 10:31:00",
+"4","Empresa ACME LTDA","12345678000190","contato@acme.com.br","1133334444","Rua Industrial, 500","São Paulo","SP","2022-11-05","ATIVO","20/10/2025 08:12:02",
+"5","Fulano de Tal","00000000000",,,"Rua Sem Nome, s/n",,"BA","2021-02-30","ATIVO","1/1/2024 00:00:00",
+"6","Beltrano","98765432100","beltrano.gmail.com","71988887777","Travessa B, 45","Lauro de Freitas","BA","2020-07-20","INATIVO","21/7/2020 00:00:00",
+"7","Ana França","11122233344","ana.franca@gmail.com","71977776666","Rua C, 100","Salvador","ba",,"INATIVO","10/6/2025 09:00:00",
+"8","Transportes Ponto Certo","12345678000190","financeiro@pontocerto.com","557140001234","Rodovia BR-324, Km 12","Feira de Santana","BA","2019-03-10","ATIVO","11/11/2025 11:11:11",
+"9",,"22233344455","sem.nome@exemplo.com","71912345678","Endereço Desconhecido","Salvador","BA","2018-12-01","ATIVO","1/1/2019 00:00:00",
+"10","Carlos Alberto","33344455566","duplicado@email.com","71900000000","Rua D, 22","Salvador","BA","2017-01-01","INATIVO","1/1/2025 12:00:00",
+"11","Carla Alberto","44455566677","duplicado@email.com","71900000001","Rua D, 23","Salvador","BA","2017-01-02","ATIVO","2/1/2025 12:00:00",
+"12","Teste CPF",,"teste@exemplo.com",,,"Salvador","BA","2016-05-05","ATIVO","6/5/2016 00:00:00","CPF/CNPJ anterior (valor inválido): 123"
+"13","Rodrigo Lima","55566677788","rodrigo.lima@gmail.com","71999991234","Rua E, 9",,"BA","2016-05-05",,"1/6/2016 10:00:00",
+"14","Epoch User","66677788899","epoch@exemplo.com","71900001111","Rua F, 1","Salvador","BA","2016-05-04","ATIVO","5/5/2016 21:00:00",
+"15","CNPJ Errado",,"cnpj@errado.com","1133334444","Rua G, 7","Sao Paulo","SP","2024-09-01","ATIVO","2/9/2024 00:00:00","CPF/CNPJ anterior (valor inválido): 123456780001"
+"16",,"77788899900"," email@exemplo.com ","71988880000","Rua H, 8","Salvador","BA","2025-12-31","ATIVO","1/1/2026 00:00:01",
+"17","Sem Local","88899900011","semlocal@exemplo.com","71977770000","Rua I, 9",,,"2023-10-10","INATIVO","11/10/2023 00:00:00",
+"18","Status Estranho","99900011122","status@exemplo.com","71966660000","Rua J, 10","Salvador","BA","2022-02-02","PENDENTE","3/2/2022 00:00:00",
+"19","ACME LTDA (duplicado)","12345678000190","contato2@acme.com.br","1133334444","Rua Industrial, 501","São Paulo","SP","2022-11-06","ATIVO","21/10/2025 08:12:02",
